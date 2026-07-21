@@ -40,3 +40,16 @@ sudo nano /etc/rancid/rancid.conf
 exit
 cat /var/lib/rancid/logs/routers.*
 exit
+rancid-run
+cat /var/lib/rancid/logs/routers.*
+Sexit
+cat /var/lib/rancid/routers/router.db
+ls -l /var/lib/rancid/routers/configs
+ping -c 3 10.0.0.1
+clogin 10.0.0.1
+cat ~/.cloginrc
+nano ~/.cloginrc
+chmod 600 ~/.cloginrc
+clogin 10.0.0.1
+123
+exit
